@@ -1,0 +1,80 @@
+import tkinter as tk
+from tkinter import ttk
+
+# ==========================================
+# EMS STORAGE MONITOR
+# Main Application Window
+# ==========================================
+
+# Main window
+root = tk.Tk()
+root.title("EMS | Storage Management Dashboard")
+root.geometry("1200x750")
+root.minsize(950, 650)
+
+# Color palette
+BG_COLOR = "#0F172A"
+HEADER_COLOR = "#111C32"
+TEXT_COLOR = "#F8FAFC"
+SECONDARY_COLOR = "#94A3B8"
+ACCENT_COLOR = "#38BDF8"
+
+# Main background
+root.configure(bg=BG_COLOR)
+
+# ==========================================
+# HEADER
+# ==========================================
+
+header = tk.Frame(root, bg=HEADER_COLOR, height=90)
+header.pack(fill="x")
+header.pack_propagate(False)
+
+title = tk.Label(
+    header,
+    text="EMS STORAGE MONITOR",
+    font=("Arial", 22, "bold"),
+    fg=TEXT_COLOR,
+    bg=HEADER_COLOR
+)
+title.pack(side="left", padx=30, pady=25)
+
+subtitle = tk.Label(
+    header,
+    text="EMBEDDED SYSTEMS | LVM MANAGEMENT",
+    font=("Arial", 10),
+    fg=SECONDARY_COLOR,
+    bg=HEADER_COLOR
+)
+subtitle.pack(side="right", padx=30)
+
+# ==========================================
+# MAIN CONTENT
+# ==========================================
+
+main = tk.Frame(root, bg=BG_COLOR)
+main.pack(fill="both", expand=True, padx=30, pady=25)
+
+welcome = tk.Label(
+    main,
+    text="Storage Overview",
+    font=("Arial", 20, "bold"),
+    fg=TEXT_COLOR,
+    bg=BG_COLOR
+)
+welcome.pack(anchor="w")
+
+description = tk.Label(
+    main,
+    text="Real-time monitoring of Logical Volume Manager",
+    font=("Arial", 11),
+    fg=SECONDARY_COLOR,
+    bg=BG_COLOR
+)
+description.pack(anchor="w", pady=(5, 20))
+
+# ==========================================
+# APPLICATION LOOP
+# ==========================================
+
+root.mainloop()

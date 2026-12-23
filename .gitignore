@@ -1,0 +1,28 @@
+# Compiled files
+*.exe
+*.o
+*.out
+*.dll
+*.so
+p1
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
